@@ -2,6 +2,8 @@
 
 App de gestão financeira para motoristas particulares: viagens, créditos adiantados, despesas e lucro líquido, com saldo por cliente.
 
+**[Abrir a demo ao vivo](https://trip-plus.pages.dev)**
+
 **Este repositório é uma demonstração.** Os dados são fictícios e ficam só na memória da aba: recarregar a página volta tudo ao início. O Trip+ real está no ar, em repositório privado, com login e banco Supabase.
 
 | Painel | Faturamento | Cliente | Financeiro |
