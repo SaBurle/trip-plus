@@ -56,3 +56,7 @@ src/
 npm install
 npm run dev
 ```
+
+## Licença
+
+Código aberto para leitura. Todos os direitos reservados © 2026 Samara Burle: uso, cópia ou distribuição dependem de autorização.
